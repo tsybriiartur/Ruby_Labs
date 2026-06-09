@@ -1,0 +1,10 @@
+<h1><%= @project.title %></h1>
+<p>Category: <%= @project.category %></p>
+<p>Main tag: <%= @project.main_tag %></p>
+<p>Client: <%= @project.client %></p>
+<p>Start date: <%= @project.start_date %></p>
+<p>Deadline: <%= @project.deadline %></p>
+<p>Budget: <%= @project.budget %></p>
+<p>Status: <%= @project.status %></p>
+<%= link_to "Edit", edit_project_path(@project) %>
+<%= button_to "Delete", @project, method: :delete %>

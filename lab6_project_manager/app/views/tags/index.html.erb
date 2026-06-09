@@ -1,0 +1,7 @@
+<h1 class="mb-3">Tags</h1>
+<%= link_to "New tag", new_tag_path, class: "btn btn-primary mb-3" %>
+<ul>
+  <% @tags.each do |tag| %>
+    <li><%= link_to tag.name, tag %></li>
+  <% end %>
+</ul>

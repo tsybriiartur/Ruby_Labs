@@ -1,0 +1,7 @@
+<h1 class="mb-3">Team members</h1>
+<%= link_to "New team member", new_team_member_path, class: "btn btn-primary mb-3" %>
+<ul>
+  <% @team_members.each do |team_member| %>
+    <li><%= link_to team_member.name, team_member %> - <%= team_member.role %></li>
+  <% end %>
+</ul>

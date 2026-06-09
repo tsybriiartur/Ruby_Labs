@@ -1,0 +1,5 @@
+<h1 class="mb-3"><%= @team_member.name %></h1>
+<p><strong>Role:</strong> <%= @team_member.role %></p>
+<p><strong>Project:</strong> <%= @team_member.project&.title %></p>
+<%= link_to "Edit", edit_team_member_path(@team_member), class: "btn btn-outline-primary" %>
+<%= button_to "Delete", @team_member, method: :delete, class: "btn btn-danger mt-2" %>

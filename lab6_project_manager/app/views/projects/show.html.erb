@@ -1,0 +1,17 @@
+<h1 class="mb-3"><%= @project.title %></h1>
+<p><strong>Category:</strong> <%= @project.category&.name %></p>
+<p><strong>Client:</strong> <%= @project.client %></p>
+<p><strong>Description:</strong> <%= @project.description %></p>
+<p><strong>Start date:</strong> <%= @project.start_date %></p>
+<p><strong>Deadline:</strong> <%= deadline_badge(@project) %></p>
+<p><strong>Budget:</strong> <%= number_to_currency(@project.budget) %></p>
+<p><strong>Status:</strong> <%= @project.status %></p>
+<p><strong>Tags:</strong> <%= @project.tags.map(&:name).join(", ") %></p>
+<h2 class="h4 mt-4">Team members</h2>
+<ul>
+  <% @project.team_members.each do |team_member| %>
+    <li><%= team_member.name %> - <%= team_member.role %></li>
+  <% end %>
+</ul>
+<%= link_to "Edit", edit_project_path(@project), class: "btn btn-outline-primary" %>
+<%= button_to "Delete", @project, method: :delete, class: "btn btn-danger mt-2" %>

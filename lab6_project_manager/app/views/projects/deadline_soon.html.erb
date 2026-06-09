@@ -1,0 +1,6 @@
+<h1 class="mb-3">Deadline soon</h1>
+<ul>
+  <% @projects.each do |project| %>
+    <li><%= link_to project.title, project %> - <%= deadline_badge(project) %></li>
+  <% end %>
+</ul>
